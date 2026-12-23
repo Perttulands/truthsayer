@@ -1,3 +1,5 @@
+> **No longer maintained. This work continues in [Ahjo](https://github.com/Ahjo-AI/ahjo).**
+
 # Aletheia the Truthsayer
 
 ![Aletheia Banner](banner.png)
